@@ -1,0 +1,20 @@
+{
+  "config": {
+    "title": "Bilibili Live",
+    "step": {
+      "user": {
+        "title": "Set up Bilibili Live",
+        "data": {
+          "uid": "Streamer UID",
+          "name": "Custom Name"
+        }
+      }
+    },
+    "error": {
+      "invalid_uid": "Please enter a numeric streamer UID"
+    },
+    "abort": {
+      "uid_already_configured": "This UID is already configured."
+    }
+  }
+}

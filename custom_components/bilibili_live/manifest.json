@@ -1,11 +1,12 @@
 {
   "domain": "bilibili_live",
   "name": "Bilibili Live",
+  "version": "3.0.0",
   "config_flow": true,
   "documentation": "https://github.com/Posartor/bilibili_live",
-  "dependencies": [],
+  "issue_tracker": "https://github.com/Posartor/bilibili_live/issues",
   "codeowners": ["@Posartor"],
-  "requirements": ["requests", "voluptuous"],
-  "iot_class": "cloud_polling",
-  "version": "2.0.0"
+  "dependencies": [],
+  "requirements": ["requests"],
+  "iot_class": "cloud_polling"
 }

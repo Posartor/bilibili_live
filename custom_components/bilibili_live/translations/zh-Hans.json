@@ -3,16 +3,18 @@
     "title": "Bilibili Live",
     "step": {
       "user": {
-        "title": "设置Bilibili Live集成",
+        "title": "设置 Bilibili Live 集成",
         "data": {
-          "uid": "主播UID",
+          "uid": "主播 UID",
           "name": "自定义名称"
         }
       }
     },
+    "error": {
+      "invalid_uid": "请输入纯数字的主播 UID"
+    },
     "abort": {
-      "uid_already_configured": "该UID已经配置过了，请输入另一个UID"
+      "uid_already_configured": "该 UID 已经配置过了，请输入其他 UID"
     }
   }
 }
-
